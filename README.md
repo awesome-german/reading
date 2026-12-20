@@ -262,6 +262,7 @@ Digital platforms have revolutionized language learning, providing instant acces
 - **Skoobe** - German e-book subscription service with unlimited reading access.
 - **Nextory** - Audiobook and e-book subscription focusing on German-language content.
 - **Storytel** - Large audiobook library with some German titles including synchronized text.
+- **[LingoLore](https://lingolore.app/stories/german/)** - Graded German short stories from A1 to C2, each with AI narration and an English translation. Free to read in the browser without an account; the iOS and Android apps add tap-to-translate and vocabulary review, with an optional paid Pro plan.
 
 **Interactive Reading**
 - **Clozemaster** - Fill-in-the-blank sentences from real German texts to practice vocabulary in context.
