@@ -272,6 +272,7 @@ Digital platforms have revolutionized language learning, providing instant acces
 - **Riveted** - Curated German news articles with difficulty ratings and reading time estimates.
 - **Blendle** - Pay-per-article platform featuring premium German journalism.
 - **Pocket (German sources)** - Save and organize German articles from across the web for later reading.
+- **[Beeblio](https://beebl.io/)** - Generates short stories, dialogues, and articles from words you already know, with a few new words each time; tap any word for its in-context meaning and audio; saved words go into spaced repetition; paste your own text to grade or simplify it. Free with daily limits; paid Plus. Web, iOS, Android.
 
 ## News and Current Affairs
 
